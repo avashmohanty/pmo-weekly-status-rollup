@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#0F1B2D"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#2DD4BF"/>
+  <text x="50" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">Weekly Status Roll-up</text>
+  <text x="50" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#94A3B8">Sample run · report date 30 Nov 2026 · 12 workstreams</text>
+
+  <!-- KPI cards -->
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="50" y="140" width="220" height="110" rx="16" fill="#1E3A5F"/>
+    <text x="80" y="185" font-size="16" fill="#94A3B8">Green</text>
+    <text x="80" y="232" font-size="44" font-weight="700" fill="#22C55E">5</text>
+    <rect x="290" y="140" width="220" height="110" rx="16" fill="#1E3A5F"/>
+    <text x="320" y="185" font-size="16" fill="#94A3B8">Amber</text>
+    <text x="320" y="232" font-size="44" font-weight="700" fill="#F59E0B">4</text>
+    <rect x="530" y="140" width="220" height="110" rx="16" fill="#1E3A5F"/>
+    <text x="560" y="185" font-size="16" fill="#94A3B8">Red</text>
+    <text x="560" y="232" font-size="44" font-weight="700" fill="#EF4444">3</text>
+    <rect x="770" y="140" width="380" height="110" rx="16" fill="#1E3A5F"/>
+    <text x="800" y="185" font-size="16" fill="#94A3B8">Overdue · Blockers · Stale</text>
+    <text x="800" y="232" font-size="36" font-weight="700" fill="#FFFFFF">3 <tspan fill="#64748B">·</tspan> 7 <tspan fill="#64748B">·</tspan> 3</text>
+  </g>
+
+  <!-- RAG bar -->
+  <rect x="50" y="280" width="1100" height="26" rx="13" fill="#334155"/>
+  <rect x="50" y="280" width="458" height="26" rx="13" fill="#22C55E"/>
+  <rect x="508" y="280" width="366" height="26" rx="0" fill="#F59E0B"/>
+  <rect x="874" y="280" width="276" height="26" rx="13" fill="#EF4444"/>
+
+  <!-- Workstream tiles: 12 -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#0F1B2D" text-anchor="middle">
+    <rect x="50"  y="340" width="170" height="70" rx="12" fill="#22C55E"/><text x="135" y="372" font-weight="700">Fleet Telematics</text><text x="135" y="394">80% · G</text>
+    <rect x="235" y="340" width="170" height="70" rx="12" fill="#22C55E"/><text x="320" y="372" font-weight="700">Plant Scheduling</text><text x="320" y="394">100% · G</text>
+    <rect x="420" y="340" width="170" height="70" rx="12" fill="#22C55E"/><text x="505" y="372" font-weight="700">Retail Pricing</text><text x="505" y="394">70% · G</text>
+    <rect x="605" y="340" width="170" height="70" rx="12" fill="#22C55E"/><text x="690" y="372" font-weight="700">Claims Automation</text><text x="690" y="394">90% · G</text>
+    <rect x="790" y="340" width="170" height="70" rx="12" fill="#22C55E"/><text x="875" y="372" font-weight="700">Warehouse WMS</text><text x="875" y="394">66% · G</text>
+    <rect x="975" y="340" width="175" height="70" rx="12" fill="#F59E0B"/><text x="1062" y="372" font-weight="700">Payments Core</text><text x="1062" y="394">62% · A</text>
+    <rect x="50"  y="425" width="170" height="70" rx="12" fill="#F59E0B"/><text x="135" y="457" font-weight="700">Freight Booking</text><text x="135" y="479">55% · A</text>
+    <rect x="235" y="425" width="170" height="70" rx="12" fill="#F59E0B"/><text x="320" y="457" font-weight="700">Vehicle Software</text><text x="320" y="479">48% · A</text>
+    <rect x="420" y="425" width="170" height="70" rx="12" fill="#F59E0B"/><text x="505" y="457" font-weight="700">Customer Onboarding</text><text x="505" y="479">30% · A</text>
+    <rect x="605" y="425" width="170" height="70" rx="12" fill="#EF4444"/><text x="690" y="457" font-weight="700" fill="#FFFFFF">Clinical Data</text><text x="690" y="479" fill="#FFFFFF">35% · R</text>
+    <rect x="790" y="425" width="170" height="70" rx="12" fill="#EF4444"/><text x="875" y="457" font-weight="700" fill="#FFFFFF">Loan Origination</text><text x="875" y="479" fill="#FFFFFF">40% · R</text>
+    <rect x="975" y="425" width="175" height="70" rx="12" fill="#EF4444"/><text x="1062" y="457" font-weight="700" fill="#FFFFFF">Supply Forecast</text><text x="1062" y="479" fill="#FFFFFF">25% · R</text>
+  </g>
+
+  <!-- Attention list -->
+  <rect x="50" y="520" width="1100" height="200" rx="16" fill="#1E3A5F"/>
+  <text x="80" y="560" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Needs attention</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#E2E8F0">
+    <text x="80" y="600"><tspan fill="#EF4444" font-weight="700">Overdue</tspan>   Clinical Data Harmonisation · Loan Origination · Customer Onboarding</text>
+    <text x="80" y="634"><tspan fill="#F59E0B" font-weight="700">Blockers</tspan>   7 open, incl. vendor build delay, security review, upstream API access</text>
+    <text x="80" y="668"><tspan fill="#94A3B8" font-weight="700">Stale</tspan>      Clinical Data Harmonisation · Loan Origination · Supply Forecast Model</text>
+  </g>
+  <text x="1150" y="745" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#64748B">Sample data · synthetic · sanitized</text>
+</svg>
