@@ -1,1 +1,13 @@
-
+workstream,owner,rag,pct_complete,milestone,milestone_date,blocker,updated_on
+Payments Core Migration,Owner A,A,62,Cutover rehearsal,2026-12-04,Test environment capacity,2026-11-28
+Fleet Telematics Rollout,Owner B,G,80,Pilot sign-off,2026-12-10,none,2026-11-30
+Clinical Data Harmonisation,Owner C,R,35,Data model freeze,2026-11-25,Source system schema change,2026-11-18
+Plant Scheduling Upgrade,Owner D,G,100,Go-live,2026-11-20,none,2026-11-29
+Freight Booking Portal,Owner E,A,55,UAT exit,2026-12-08,Pending security review,2026-11-30
+Retail Pricing Engine,Owner F,G,70,Price list load,2026-12-15,none,2026-11-30
+Loan Origination Refresh,Owner G,R,40,Credit policy sign-off,2026-11-27,Compliance reviewer unassigned,2026-11-10
+Vehicle Software Release,Owner H,A,48,Integration test,2026-12-12,Supplier build delay,2026-11-29
+Warehouse WMS Integration,Owner I,G,66,Interface build,2026-12-18,none,2026-11-30
+Customer Onboarding Redesign,Owner J,A,30,Journey design,2026-11-22,Stakeholder availability,2026-11-26
+Claims Automation,Owner K,G,90,Parallel run,2026-12-05,none,2026-11-30
+Supply Forecast Model,Owner L,R,25,Data feed live,2026-12-01,Upstream API access pending,2026-11-20
