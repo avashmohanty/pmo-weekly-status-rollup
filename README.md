@@ -1,5 +1,11 @@
 # Weekly Status Roll-up for PMO
 
+![Weekly Status Roll-up thumbnail](assets/thumbnail.png)
+
+![Sample output](examples/sample_output.png)
+Text version: [examples/sample_output.md](examples/sample_output.md)
+
+
 Turns per-workstream status rows into one executive status note in seconds.
 
 ## Problem
